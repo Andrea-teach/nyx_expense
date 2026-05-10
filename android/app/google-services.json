@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "1061868469",
+    "firebase_url": "https://finance-ac741-default-rtdb.asia-southeast1.firebasedatabase.app/",
+    "project_id": "finance-ac741",
+    "storage_bucket": "finance-ac741.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1061868469:android:6e37a025004a1f3baebffc",
+        "android_client_info": {
+          "package_name": "com.example.nyx_finance"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1061868469-v4qhp9ecdlqbtk7q30pu536qgbgrjfgp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.nyx_finance",
+            "certificate_hash": "c45f7d6d0c1f08cc1e9a49e8d39de44142f61ba6"
+          }
+        },
+        {
+          "client_id": "1061868469-81d8d9c86ujsqusbbnalq5jhog81qndl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAME_fi5sxorco_89Ex7Q9_8PSgal--ppo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1061868469-81d8d9c86ujsqusbbnalq5jhog81qndl.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1061868469-rs1aqq5b5r88sge3ahhc8ep6grfmg1j4.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.nyxFinance"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

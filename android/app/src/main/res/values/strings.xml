@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NYX Expense</string>
+
+    <string name="facebook_app_id">1334052761959263</string>
+
+    <string name="facebook_client_token">6db1e9b84d0c78532c72d8895a3dcb1f</string>
+
+    <string name="fb_login_protocol_scheme">fb1334052761959263</string>
+</resources>
